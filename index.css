@@ -1,0 +1,58 @@
+.back-3{
+    width: 100vw;
+    height: 100vw;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.container{
+    width:500px;
+    height: 250px;
+    border-radius: 20px;
+    border-color: rgb(16, 75, 76);
+    background-color: aqua;
+    display: flex;
+    flex-direction: row;
+    padding: 7px;
+}
+.menu{
+    width:250px;
+    height :250px;
+    display: flex;
+    flex-direction: column;
+    display: flex;
+    background-color: rgb(255, 255, 255);
+     border-radius: 20px;
+  
+
+
+}
+.menu-1{
+    display: flex;
+    flex-direction: row;
+}
+.huvaari{
+    width: 250px;
+    height:250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.convertin{
+    display: flex;
+    flex-direction: column;
+}
+.shiljuuleh{
+    width:180px;
+    
+}
+.sum{
+    width:100px;
+    margin: 20px;
+    position: relative;
+    left: 50px
+    
+}
